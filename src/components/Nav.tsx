@@ -15,7 +15,7 @@ export default function Nav() {
   return (
     <nav className="flex justify-between items-center px-8 py-6 border-b border-white/10">
       <Link href="/" className="text-sm tracking-widest uppercase text-white/60 hover:text-white transition">
-        Timewalker Inc.
+        Timewalker Inc.<sup className="text-[0.7em] tracking-normal ml-0.5">™</sup>
       </Link>
       <div className="flex gap-6">
         {LINKS.map((link) => (
