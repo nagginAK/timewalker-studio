@@ -4,19 +4,19 @@ import Footer from '@/components/Footer';
 
 export default function Privacy() {
   return (
-    <main className="min-h-screen bg-black text-white font-sans">
+    <main className="min-h-screen bg-paper text-ink font-sans">
       <Nav />
 
       <section className="px-8 py-32 max-w-3xl mx-auto">
-        <p className="text-xs tracking-widest uppercase text-white/30 mb-6">Legal</p>
+        <p className="text-xs tracking-widest uppercase text-ink/55 mb-6">Legal</p>
         <h1 className="text-4xl md:text-5xl font-bold leading-tight tracking-tight mb-4">
           Privacy Policy
         </h1>
-        <p className="text-sm text-white/40 mb-16">Last updated: June 2026</p>
+        <p className="text-sm text-ink/60 mb-16">Last updated: June 2026</p>
 
-        <div className="space-y-12 text-sm text-white/50 leading-relaxed">
+        <div className="space-y-12 text-sm text-ink/65 leading-relaxed">
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">1. Overview</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">1. Overview</h2>
             <p>
               Timewalker Inc. (&quot;Timewalker,&quot; &quot;we,&quot; &quot;us,&quot; or
               &quot;our&quot;) operates timewalker.studio and the ventures listed on this
@@ -26,7 +26,7 @@ export default function Privacy() {
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">2. Information We Collect</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">2. Information We Collect</h2>
             <p className="mb-3">We collect information in the following ways:</p>
             <p className="mb-3">
               Information you provide directly: when you submit a contact form, request
@@ -41,7 +41,7 @@ export default function Privacy() {
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">3. How We Use Information</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">3. How We Use Information</h2>
             <p>
               We use the information we collect to respond to inquiries, provide
               quotes and services, process payments, and improve our site. We do not
@@ -50,7 +50,7 @@ export default function Privacy() {
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">4. Payment Information</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">4. Payment Information</h2>
             <p>
               Payments made through this site are processed by Stripe, a third-party
               payment processor. We do not store your full card details on our
@@ -60,7 +60,7 @@ export default function Privacy() {
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">5. Information Sharing</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">5. Information Sharing</h2>
             <p>
               We do not share your personal information with third parties except as
               needed to operate our business (for example, our email and payment
@@ -69,7 +69,7 @@ export default function Privacy() {
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">6. Data Retention</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">6. Data Retention</h2>
             <p>
               We retain contact and project information for as long as reasonably
               necessary to respond to your inquiry, fulfill a service, or meet legal
@@ -78,7 +78,7 @@ export default function Privacy() {
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">7. Your Choices</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">7. Your Choices</h2>
             <p>
               You may request access to, correction of, or deletion of the personal
               information we hold about you at any time by contacting us using the
@@ -87,7 +87,7 @@ export default function Privacy() {
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">8. Changes to This Policy</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">8. Changes to This Policy</h2>
             <p>
               We may update this Privacy Policy from time to time. Changes will be
               posted on this page with an updated revision date.
@@ -95,14 +95,14 @@ export default function Privacy() {
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">9. Contact Us</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">9. Contact Us</h2>
             <p>
               Questions about this policy can be sent to{' '}
-              <a href="mailto:info@timewalker.studio" className="text-white/70 hover:text-white underline">
+              <a href="mailto:info@timewalker.studio" className="text-ink/75 hover:text-ink underline">
                 info@timewalker.studio
               </a>{' '}
               or via our{' '}
-              <Link href="/contact" className="text-white/70 hover:text-white underline">
+              <Link href="/contact" className="text-ink/75 hover:text-ink underline">
                 contact page
               </Link>
               .

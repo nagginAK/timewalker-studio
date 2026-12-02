@@ -7,16 +7,16 @@ import Footer from '@/components/Footer';
 
 export default function About() {
   return (
-    <main className="min-h-screen bg-black text-white font-sans">
+    <main className="min-h-screen bg-paper text-ink font-sans">
       <Nav />
 
       {/* Hero */}
-      <section className="px-8 py-40 max-w-3xl mx-auto border-b border-white/10">
+      <section className="px-8 py-40 max-w-3xl mx-auto border-b border-ink/10">
         <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6 }}
-          className="text-xs tracking-widest uppercase text-white/30 mb-8"
+          className="text-xs tracking-widest uppercase text-ink/55 mb-8"
         >
           About
         </motion.p>
@@ -32,7 +32,7 @@ export default function About() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.1 }}
-          className="text-base text-white/50 leading-relaxed"
+          className="text-base text-ink/65 leading-relaxed"
         >
           Timewalker Inc. started as one person&apos;s answer to a simple
           problem: too many good ideas, not enough structure to carry them.
@@ -43,17 +43,17 @@ export default function About() {
       </section>
 
       {/* Story */}
-      <section className="px-8 py-24 max-w-3xl mx-auto border-b border-white/10">
+      <section className="px-8 py-24 max-w-3xl mx-auto border-b border-ink/10">
         <div className="flex items-center gap-4 mb-12">
-          <p className="text-xs tracking-widest uppercase text-white/30 shrink-0">The Story</p>
-          <div className="flex-1 h-px bg-white/10" />
+          <p className="text-xs tracking-widest uppercase text-ink/55 shrink-0">The Story</p>
+          <div className="flex-1 h-px bg-ink/10" />
         </div>
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="space-y-6 text-base text-white/50 leading-relaxed"
+          className="space-y-6 text-base text-ink/65 leading-relaxed"
         >
           <p>
             Timewalker Inc. is based in Broward County, Florida, and was
@@ -67,7 +67,7 @@ export default function About() {
             What started as a single person learning construction
             management, screen printing, and media production in parallel
             has grown into a small group of ventures, each one given the
-            room to develop at its own pace. Architecture & Construction
+            room to develop at its own pace. Design & Construction
             Management is working toward Florida CGC licensure. Sherel &
             Shawnel is standing up a full apparel production studio.
             The Hustle Blueprint is building out a media and content
@@ -82,10 +82,10 @@ export default function About() {
       </section>
 
       {/* Values */}
-      <section className="px-8 py-24 max-w-3xl mx-auto border-b border-white/10">
+      <section className="px-8 py-24 max-w-3xl mx-auto border-b border-ink/10">
         <div className="flex items-center gap-4 mb-12">
-          <p className="text-xs tracking-widest uppercase text-white/30 shrink-0">What We Value</p>
-          <div className="flex-1 h-px bg-white/10" />
+          <p className="text-xs tracking-widest uppercase text-ink/55 shrink-0">What We Value</p>
+          <div className="flex-1 h-px bg-ink/10" />
         </div>
         <div className="space-y-10">
           {[
@@ -113,10 +113,10 @@ export default function About() {
               transition={{ duration: 0.6 }}
               className="flex gap-8"
             >
-              <p className="text-xs tracking-widest uppercase text-white/30 shrink-0 pt-1">{item.n}</p>
+              <p className="text-xs tracking-widest uppercase text-ink/55 shrink-0 pt-1">{item.n}</p>
               <div>
                 <h3 className="text-xl font-semibold mb-2">{item.title}</h3>
-                <p className="text-sm text-white/50 leading-relaxed max-w-xl">{item.body}</p>
+                <p className="text-sm text-ink/65 leading-relaxed max-w-xl">{item.body}</p>
               </div>
             </motion.div>
           ))}
@@ -137,7 +137,7 @@ export default function About() {
           </h2>
           <Link
             href="/ventures"
-            className="text-sm px-6 py-3 border border-white/40 hover:bg-white hover:text-black transition-all duration-200 shrink-0"
+            className="text-sm px-6 py-3 border border-ink/40 hover:bg-ink hover:text-paper transition-all duration-200 shrink-0"
           >
             See the ventures →
           </Link>

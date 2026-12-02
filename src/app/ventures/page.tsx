@@ -8,11 +8,11 @@ import Footer from '@/components/Footer';
 const VENTURES = [
   {
     n: '01',
-    name: 'Architecture & CM',
+    name: 'Design & Construction Management',
     status: 'In progress',
     summary: 'Residential and commercial design-build services, run under Timewalker Inc.',
     body: [
-      'Architecture & Construction Management is the firm’s design-build practice — full-service work spanning concept, drawings, permitting, and construction oversight for residential and small commercial projects.',
+      'Design & Construction Management is the firm’s design-build practice — full-service work spanning concept, drawings, permitting, and construction oversight for residential and small commercial projects.',
       'Florida CGC (Certified General Contractor) licensure is currently in progress. We’re building the practice the right way: getting licensed before taking on paid client work, not after. Target for the first paid engagement is early 2027.',
       'Once licensed, the practice will focus on South Florida — renovations, additions, and ground-up small-scale builds — with the same hands-on approach across design and construction.',
     ],
@@ -43,15 +43,15 @@ const VENTURES = [
 
 export default function Ventures() {
   return (
-    <main className="min-h-screen bg-black text-white font-sans">
+    <main className="min-h-screen bg-paper text-ink font-sans">
       <Nav />
 
-      <section className="px-8 py-32 max-w-3xl mx-auto border-b border-white/10">
+      <section className="px-8 py-32 max-w-3xl mx-auto border-b border-ink/10">
         <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6 }}
-          className="text-xs tracking-widest uppercase text-white/30 mb-8"
+          className="text-xs tracking-widest uppercase text-ink/55 mb-8"
         >
           Ventures
         </motion.p>
@@ -67,7 +67,7 @@ export default function Ventures() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.1 }}
-          className="text-base text-white/50 leading-relaxed"
+          className="text-base text-ink/65 leading-relaxed"
         >
           Each venture under Timewalker Inc. is built and run independently,
           on its own timeline — but held to the same bar for craft and
@@ -78,7 +78,7 @@ export default function Ventures() {
       {VENTURES.map((v, i) => (
         <section
           key={v.n}
-          className={`px-8 py-24 max-w-3xl mx-auto ${i < VENTURES.length - 1 ? 'border-b border-white/10' : ''}`}
+          className={`px-8 py-24 max-w-3xl mx-auto ${i < VENTURES.length - 1 ? 'border-b border-ink/10' : ''}`}
         >
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -87,16 +87,16 @@ export default function Ventures() {
             transition={{ duration: 0.6 }}
           >
             <div className="flex items-center gap-6 mb-6">
-              <p className="text-xs tracking-widest uppercase text-white/30">{v.n}</p>
+              <p className="text-xs tracking-widest uppercase text-ink/55">{v.n}</p>
               <h2 className="text-2xl md:text-3xl font-semibold">{v.name}</h2>
-              <span className="text-xs tracking-widest uppercase text-white/40 border border-white/15 px-3 py-1 ml-auto">
+              <span className="text-xs tracking-widest uppercase text-ink/60 border border-ink/15 px-3 py-1 ml-auto">
                 {v.status}
               </span>
             </div>
-            <p className="text-base text-white/60 mb-8">{v.summary}</p>
+            <p className="text-base text-ink/70 mb-8">{v.summary}</p>
             <div className="space-y-4">
               {v.body.map((p, j) => (
-                <p key={j} className="text-sm text-white/50 leading-relaxed">
+                <p key={j} className="text-sm text-ink/65 leading-relaxed">
                   {p}
                 </p>
               ))}
@@ -118,7 +118,7 @@ export default function Ventures() {
           </h2>
           <Link
             href="/contact"
-            className="text-sm px-6 py-3 border border-white/40 hover:bg-white hover:text-black transition-all duration-200 shrink-0"
+            className="text-sm px-6 py-3 border border-ink/40 hover:bg-ink hover:text-paper transition-all duration-200 shrink-0"
           >
             Get in touch →
           </Link>

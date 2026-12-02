@@ -42,18 +42,18 @@ export default function PaymentForm() {
   return (
     <div className="space-y-6">
       <div>
-        <label className="block text-neutral-500 text-sm mb-2">Project / Service</label>
+        <label className="block text-ink/60 text-sm mb-2">Project / Service</label>
         <input
           type="text"
           value={service}
           onChange={(e) => setService(e.target.value)}
           placeholder="e.g. Logo Design Deposit"
-          className="w-full bg-transparent border border-neutral-800 px-4 py-3 text-white placeholder-neutral-600 focus:border-neutral-500 focus:outline-none transition-colors"
+          className="w-full bg-transparent border border-ink/20 px-4 py-3 text-ink placeholder-ink/40 focus:border-ink/60 focus:outline-none transition-colors"
         />
       </div>
 
       <div>
-        <label className="block text-neutral-500 text-sm mb-2">Amount (USD)</label>
+        <label className="block text-ink/60 text-sm mb-2">Amount (USD)</label>
         <input
           type="number"
           min="1"
@@ -61,16 +61,16 @@ export default function PaymentForm() {
           value={amount}
           onChange={(e) => setAmount(e.target.value)}
           placeholder="500"
-          className="w-full bg-transparent border border-neutral-800 px-4 py-3 text-white placeholder-neutral-600 focus:border-neutral-500 focus:outline-none transition-colors"
+          className="w-full bg-transparent border border-ink/20 px-4 py-3 text-ink placeholder-ink/40 focus:border-ink/60 focus:outline-none transition-colors"
         />
       </div>
 
-      {error && <p className="text-red-400 text-sm">{error}</p>}
+      {error && <p className="text-red-700 text-sm">{error}</p>}
 
       <button
         onClick={handleSubmit}
         disabled={loading}
-        className="w-full bg-white text-black px-6 py-3 font-medium hover:bg-neutral-200 transition-colors disabled:opacity-50"
+        className="w-full bg-ink text-paper px-6 py-3 font-medium hover:bg-ink/80 transition-colors disabled:opacity-50"
       >
         {loading ? 'Redirecting...' : 'Continue to Payment'}
       </button>

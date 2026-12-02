@@ -4,19 +4,19 @@ import Footer from '@/components/Footer';
 
 export default function Terms() {
   return (
-    <main className="min-h-screen bg-black text-white font-sans">
+    <main className="min-h-screen bg-paper text-ink font-sans">
       <Nav />
 
       <section className="px-8 py-32 max-w-3xl mx-auto">
-        <p className="text-xs tracking-widest uppercase text-white/30 mb-6">Legal</p>
+        <p className="text-xs tracking-widest uppercase text-ink/55 mb-6">Legal</p>
         <h1 className="text-4xl md:text-5xl font-bold leading-tight tracking-tight mb-4">
           Terms of Service
         </h1>
-        <p className="text-sm text-white/40 mb-16">Last updated: June 2026</p>
+        <p className="text-sm text-ink/60 mb-16">Last updated: June 2026</p>
 
-        <div className="space-y-12 text-sm text-white/50 leading-relaxed">
+        <div className="space-y-12 text-sm text-ink/65 leading-relaxed">
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">1. Agreement to Terms</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">1. Agreement to Terms</h2>
             <p>
               These Terms of Service (&quot;Terms&quot;) govern your use of
               timewalker.studio and any services offered by Timewalker Inc. and its
@@ -26,17 +26,17 @@ export default function Terms() {
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">2. Services</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">2. Services</h2>
             <p>
               Timewalker Inc. operates as a holding company for several independent
-              ventures, including architecture and construction management, custom
+              ventures, including design and construction management, custom
               apparel, and media production. Specific terms, pricing, and timelines
               for any project will be confirmed directly with you before work begins.
             </p>
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">3. Quotes and Estimates</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">3. Quotes and Estimates</h2>
             <p>
               Any pricing, estimate, or quote provided through this site or in
               correspondence is non-binding until confirmed in writing. Final project
@@ -46,7 +46,7 @@ export default function Terms() {
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">4. Payments and Deposits</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">4. Payments and Deposits</h2>
             <p>
               Where a deposit or payment is requested through this site, payments are
               processed securely through Stripe. Deposits are generally non-refundable
@@ -56,7 +56,7 @@ export default function Terms() {
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">5. Licensing and Compliance</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">5. Licensing and Compliance</h2>
             <p>
               Where applicable, services such as construction management are performed
               in accordance with applicable Florida licensing requirements. We will not
@@ -66,7 +66,7 @@ export default function Terms() {
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">6. Intellectual Property</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">6. Intellectual Property</h2>
             <p>
               All content on this site — including text, graphics, and branding for
               Timewalker Inc. and its ventures — is owned by Timewalker Inc. unless
@@ -75,7 +75,7 @@ export default function Terms() {
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">7. Limitation of Liability</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">7. Limitation of Liability</h2>
             <p>
               To the fullest extent permitted by law, Timewalker Inc. is not liable for
               indirect, incidental, or consequential damages arising from your use of
@@ -85,7 +85,7 @@ export default function Terms() {
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">8. Governing Law</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">8. Governing Law</h2>
             <p>
               These Terms are governed by the laws of the State of Florida, without
               regard to conflict-of-law principles.
@@ -93,7 +93,7 @@ export default function Terms() {
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">9. Changes to These Terms</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">9. Changes to These Terms</h2>
             <p>
               We may update these Terms from time to time. Continued use of the site
               after changes are posted constitutes acceptance of the revised Terms.
@@ -101,14 +101,14 @@ export default function Terms() {
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-white/80 mb-3">10. Contact Us</h2>
+            <h2 className="text-lg font-semibold text-ink/80 mb-3">10. Contact Us</h2>
             <p>
               Questions about these Terms can be sent to{' '}
-              <a href="mailto:info@timewalker.studio" className="text-white/70 hover:text-white underline">
+              <a href="mailto:info@timewalker.studio" className="text-ink/75 hover:text-ink underline">
                 info@timewalker.studio
               </a>{' '}
               or via our{' '}
-              <Link href="/contact" className="text-white/70 hover:text-white underline">
+              <Link href="/contact" className="text-ink/75 hover:text-ink underline">
                 contact page
               </Link>
               .

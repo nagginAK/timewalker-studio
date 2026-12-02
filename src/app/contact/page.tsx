@@ -33,7 +33,7 @@ export default function Contact() {
   };
 
   return (
-    <main className="min-h-screen bg-black text-white font-sans">
+    <main className="min-h-screen bg-paper text-ink font-sans">
 
       <Nav />
 
@@ -43,7 +43,7 @@ export default function Contact() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6 }}
-          className="text-xs tracking-widest uppercase text-white/30 mb-6"
+          className="text-xs tracking-widest uppercase text-ink/55 mb-6"
         >
           Contact
         </motion.p>
@@ -65,7 +65,7 @@ export default function Contact() {
           className="space-y-6 mb-16"
         >
           <div>
-            <label htmlFor="name" className="block text-xs tracking-widest uppercase text-white/30 mb-2">
+            <label htmlFor="name" className="block text-xs tracking-widest uppercase text-ink/55 mb-2">
               Name
             </label>
             <input
@@ -75,13 +75,13 @@ export default function Contact() {
               required
               value={form.name}
               onChange={handleChange}
-              className="w-full bg-transparent border border-white/10 focus:border-white/40 rounded-none px-4 py-3 text-white placeholder:text-white/20 outline-none transition"
+              className="w-full bg-transparent border border-ink/10 focus:border-ink/40 rounded-none px-4 py-3 text-ink placeholder:text-ink/45 outline-none transition"
               placeholder="Your name"
             />
           </div>
 
           <div>
-            <label htmlFor="email" className="block text-xs tracking-widest uppercase text-white/30 mb-2">
+            <label htmlFor="email" className="block text-xs tracking-widest uppercase text-ink/55 mb-2">
               Email
             </label>
             <input
@@ -91,13 +91,13 @@ export default function Contact() {
               required
               value={form.email}
               onChange={handleChange}
-              className="w-full bg-transparent border border-white/10 focus:border-white/40 rounded-none px-4 py-3 text-white placeholder:text-white/20 outline-none transition"
+              className="w-full bg-transparent border border-ink/10 focus:border-ink/40 rounded-none px-4 py-3 text-ink placeholder:text-ink/45 outline-none transition"
               placeholder="you@example.com"
             />
           </div>
 
           <div>
-            <label htmlFor="phone" className="block text-xs tracking-widest uppercase text-white/30 mb-2">
+            <label htmlFor="phone" className="block text-xs tracking-widest uppercase text-ink/55 mb-2">
               Phone
             </label>
             <input
@@ -106,13 +106,13 @@ export default function Contact() {
               type="tel"
               value={form.phone}
               onChange={handleChange}
-              className="w-full bg-transparent border border-white/10 focus:border-white/40 rounded-none px-4 py-3 text-white placeholder:text-white/20 outline-none transition"
+              className="w-full bg-transparent border border-ink/10 focus:border-ink/40 rounded-none px-4 py-3 text-ink placeholder:text-ink/45 outline-none transition"
               placeholder="(555) 555-5555"
             />
           </div>
 
           <div>
-            <label htmlFor="message" className="block text-xs tracking-widest uppercase text-white/30 mb-2">
+            <label htmlFor="message" className="block text-xs tracking-widest uppercase text-ink/55 mb-2">
               Message
             </label>
             <textarea
@@ -122,7 +122,7 @@ export default function Contact() {
               rows={5}
               value={form.message}
               onChange={handleChange}
-              className="w-full bg-transparent border border-white/10 focus:border-white/40 rounded-none px-4 py-3 text-white placeholder:text-white/20 outline-none transition resize-none"
+              className="w-full bg-transparent border border-ink/10 focus:border-ink/40 rounded-none px-4 py-3 text-ink placeholder:text-ink/45 outline-none transition resize-none"
               placeholder="Tell us about your project"
             />
           </div>
@@ -130,16 +130,16 @@ export default function Contact() {
           <button
             type="submit"
             disabled={status === 'submitting'}
-            className="inline-block text-sm tracking-widest uppercase bg-white text-black px-8 py-3 hover:bg-white/80 transition disabled:opacity-50"
+            className="inline-block text-sm tracking-widest uppercase bg-ink text-paper px-8 py-3 hover:bg-ink/80 transition disabled:opacity-50"
           >
             {status === 'submitting' ? 'Sending…' : 'Send Message'}
           </button>
 
           {status === 'success' && (
-            <p className="text-sm text-white/60 pt-2">Thanks — we&apos;ll be in touch soon.</p>
+            <p className="text-sm text-ink/70 pt-2">Thanks — we&apos;ll be in touch soon.</p>
           )}
           {status === 'error' && (
-            <p className="text-sm text-red-400 pt-2">Something went wrong. Please try again.</p>
+            <p className="text-sm text-red-700 pt-2">Something went wrong. Please try again.</p>
           )}
         </motion.form>
 
@@ -147,23 +147,23 @@ export default function Contact() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.3 }}
-          className="space-y-8 border-t border-white/10 pt-10"
+          className="space-y-8 border-t border-ink/10 pt-10"
         >
           <div>
-            <p className="text-xs tracking-widest uppercase text-white/30 mb-2">Email</p>
-            <a href="mailto:info@timewalker.studio" className="text-lg text-white/70 hover:text-white transition">
+            <p className="text-xs tracking-widest uppercase text-ink/55 mb-2">Email</p>
+            <a href="mailto:info@timewalker.studio" className="text-lg text-ink/75 hover:text-ink transition">
               info@timewalker.studio
             </a>
           </div>
 
           <div>
-            <p className="text-xs tracking-widest uppercase text-white/30 mb-2">Based In</p>
-            <p className="text-lg text-white/70">Broward County, Florida</p>
+            <p className="text-xs tracking-widest uppercase text-ink/55 mb-2">Based In</p>
+            <p className="text-lg text-ink/75">Broward County, Florida</p>
           </div>
 
           <div>
-            <p className="text-xs tracking-widest uppercase text-white/30 mb-2">Services</p>
-            <p className="text-lg text-white/70">Architecture & Construction Management · Screen Printing · Media</p>
+            <p className="text-xs tracking-widest uppercase text-ink/55 mb-2">Services</p>
+            <p className="text-lg text-ink/75">Design & Construction Management · Screen Printing · Media</p>
           </div>
         </motion.div>
       </section>

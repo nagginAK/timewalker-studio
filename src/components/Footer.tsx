@@ -2,18 +2,18 @@ import Link from 'next/link';
 
 export default function Footer() {
   return (
-    <footer className="px-8 py-10 border-t border-white/10">
+    <footer className="px-8 py-10 border-t border-ink/10">
       <div className="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
         <div>
-          <p className="text-xs text-white/20">© {new Date().getFullYear()} Timewalker Inc.</p>
-          <p className="text-xs text-white/20 mt-1">Broward County, Florida</p>
+          <p className="text-xs text-ink/45">© {new Date().getFullYear()} Timewalker Inc.</p>
+          <p className="text-xs text-ink/45 mt-1">Broward County, Florida</p>
         </div>
 
         <div className="flex gap-6">
-          <Link href="/privacy" className="text-xs text-white/30 hover:text-white/60 transition">
+          <Link href="/privacy" className="text-xs text-ink/55 hover:text-ink/70 transition">
             Privacy Policy
           </Link>
-          <Link href="/terms" className="text-xs text-white/30 hover:text-white/60 transition">
+          <Link href="/terms" className="text-xs text-ink/55 hover:text-ink/70 transition">
             Terms of Service
           </Link>
         </div>
@@ -22,7 +22,7 @@ export default function Footer() {
           <a
             href="#"
             aria-label="Instagram"
-            className="text-white/30 hover:text-white/60 transition"
+            className="text-ink/55 hover:text-ink/70 transition"
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <rect x="2" y="2" width="20" height="20" rx="5" />
@@ -33,7 +33,7 @@ export default function Footer() {
           <a
             href="#"
             aria-label="LinkedIn"
-            className="text-white/30 hover:text-white/60 transition"
+            className="text-ink/55 hover:text-ink/70 transition"
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M4 4h16v16H4z" opacity="0" />

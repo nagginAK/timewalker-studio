@@ -13,8 +13,8 @@ export default function Nav() {
   const pathname = usePathname();
 
   return (
-    <nav className="flex justify-between items-center px-8 py-6 border-b border-white/10">
-      <Link href="/" className="text-sm tracking-widest uppercase text-white/60 hover:text-white transition">
+    <nav className="flex justify-between items-center px-8 py-6 border-b border-ink/10">
+      <Link href="/" className="text-sm font-semibold tracking-[0.22em] uppercase text-ink hover:text-ink/70 transition">
         Timewalker Inc.<sup className="text-[0.7em] tracking-normal ml-0.5">™</sup>
       </Link>
       <div className="flex gap-6">
@@ -23,7 +23,7 @@ export default function Nav() {
             key={link.href}
             href={link.href}
             className={`text-sm transition ${
-              pathname === link.href ? 'text-white' : 'text-white/60 hover:text-white'
+              pathname === link.href ? 'text-ink' : 'text-ink/70 hover:text-ink'
             }`}
           >
             {link.label}

@@ -26,7 +26,7 @@ export default function DepositButton({
     <button
       onClick={handlePayment}
       disabled={loading}
-      className="bg-white text-black px-6 py-3 font-medium hover:bg-neutral-200 transition-colors disabled:opacity-50"
+      className="bg-ink text-paper px-6 py-3 font-medium hover:bg-ink/80 transition-colors disabled:opacity-50"
     >
       {loading ? 'Redirecting...' : `Pay $${amount} Deposit`}
     </button>
