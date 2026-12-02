@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import TWMark from '@/components/TWMark';
 
 const LINKS = [
   { href: '/ventures', label: 'Ventures' },
@@ -14,7 +15,8 @@ export default function Nav() {
 
   return (
     <nav className="flex justify-between items-center px-8 py-6 border-b border-ink/10">
-      <Link href="/" className="text-sm font-semibold tracking-[0.22em] uppercase text-ink hover:text-ink/70 transition">
+      <Link href="/" className="flex items-center gap-3 text-sm font-semibold tracking-[0.22em] uppercase text-ink hover:text-ink/70 transition">
+        <TWMark size={30} />
         Timewalker Inc.<sup className="text-[0.7em] tracking-normal ml-0.5">™</sup>
       </Link>
       <div className="flex gap-6">

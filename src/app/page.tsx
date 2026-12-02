@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import Link from 'next/link';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
+import TWMark from '@/components/TWMark';
 
 export default function Home() {
   return (
@@ -11,7 +12,10 @@ export default function Home() {
       <Nav />
 
       {/* Hero: laid out like the Facebook cover. Spaced name, short rule, the four words. */}
-      <section className="px-8 pt-36 pb-32 max-w-5xl mx-auto border-b border-ink/10 text-center">
+      <section className="px-8 pt-28 pb-32 max-w-5xl mx-auto border-b border-ink/10 text-center">
+        <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.6 }} className="mb-10">
+          <TWMark size={64} />
+        </motion.div>
         <motion.h1
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
